@@ -58,7 +58,7 @@ internal fun GeneratorTextField(
     keyboardOptions = KeyboardOptions(imeAction = ImeAction.Next),
     singleLine = true,
     enabled = enabled,
-    visualTransformation = when(prefix) {
+    visualTransformation = @Suppress("DEPRECATION") when(prefix) {
       null -> VisualTransformation.None
       else -> VisualTransformation { text ->
         val transformedText = buildAnnotatedString {
